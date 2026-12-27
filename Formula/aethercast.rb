@@ -1,20 +1,20 @@
 class Aethercast < Formula
   desc "Open-source 7-source weather fusion CLI & MCP v2 server (Rust/WASM, CQR, 51-member ENS)"
   homepage "https://gzynyu.github.io/aethercast/"
-  version "4.0.0"
+  version "4.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/GzyNYU/aethercast/releases/download/v#{version}/aethercast-cli-mcp-macos-arm64.tar.gz"
-      sha256 "c0aafa3cb84c8dc67fb4565a473ba5db7f806f65929f3ec43ee20885cee37245"
+      sha256 "454d713f763a5bef9eddf64410848464f73a35c4e55ebb5c24e29ffae79978cf"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/GzyNYU/aethercast/releases/download/v#{version}/aethercast-cli-mcp-linux-x64.tar.gz"
-      sha256 "ead43d24b180aa87787486554c147b39422832013cd078e369de29cbc74892c2"
+      sha256 "fd2a2e067c362b5369dec87465cf77913439906341c81fea0e08c68d19308bad"
     end
   end
 
