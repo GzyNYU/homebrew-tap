@@ -1,9 +1,9 @@
 cask "aethercast" do
   arch arm: "aarch64", intel: "x64"
 
-  version "4.1.0"
-  sha256 arm:   "5ef608713a72420dc125b75dadad3c91f997e5a178236707d3505b19e7ad0fd0",
-         intel: "fa175eb1e87d893cf898e4c659d257a3bebde45958096d684b4559dc0ffd5862"
+  version "4.2.0"
+  sha256 arm:   "605d6dda9b5e24aab33f7d383d6bbcd63912dcaf64d3034d6601a477003b3758",
+         intel: "c2156da74607a676601e4cbde8bad715ba933a282571ee3b21eca8fb307961cd"
 
   url "https://github.com/GzyNYU/aethercast/releases/download/v#{version}/AetherCast_#{version}_#{arch}.dmg"
   name "AetherCast"
