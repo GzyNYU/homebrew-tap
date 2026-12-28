@@ -1,24 +1,24 @@
 class Aethercast < Formula
   desc "Open-source multi-source weather fusion CLI & interactive MCP App server (Rust/WASM, METAR assimilation, HRRR/AROME/UKMO)"
   homepage "https://gzynyu.github.io/aethercast/"
-  version "5.0.0"
+  version "5.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/GzyNYU/aethercast/releases/download/v#{version}/aethercast-cli-mcp-macos-arm64.tar.gz"
-      sha256 "f6ba4fb2287605050752f368a68a85fb70d4b40faec5ba6eeb2a5af43c2cd6ad"
+      sha256 "06932504179938aecdea50dfaf413a5415d8da6ce64c24d53f4b39284b941235"
     end
     on_intel do
       url "https://github.com/GzyNYU/aethercast/releases/download/v#{version}/aethercast-cli-mcp-macos-x64.tar.gz"
-      sha256 "a2e1165fed5a0972c0ae9baf75834b63db0c7b3ee2dda474eb7ba93677a85126"
+      sha256 "fdc6dc8f5749f9f91c9fc854d7cc4cc8caf0c0f4c3efd0c8cc1cf0b000bd5644"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/GzyNYU/aethercast/releases/download/v#{version}/aethercast-cli-mcp-linux-x64.tar.gz"
-      sha256 "6dc8107aeb7bc84885a711af2c8a5a65e57d3fca73c469d9c73a7be5b7080e39"
+      sha256 "0e590d264ea1567d4eabafca51fa1791c1e5cecf692e64320355302ab8d4be09"
     end
   end
 
